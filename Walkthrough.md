@@ -31,9 +31,6 @@ This application allows users to sync their games from Itchio to the Playdate de
 - **Performance and Design**: The app is designed for efficiency and user-friendliness, adhering to best practices in coding and design.
 - **Feedback and Support**: Details on how users can report issues or seek help.
 
-## Navigational Flowchart
-[Insert navigational flowchart image here]
-
 ## Screenshots and Descriptions
 <figure style="width: 25%;">
     <img src="https://github.com/omniboyOK/playdate-itchio-sync-client/assets/16128709/0b46446e-ed93-4671-9573-b35e7993e16d"

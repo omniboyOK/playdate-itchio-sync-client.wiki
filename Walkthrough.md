@@ -21,14 +21,14 @@ This application allows users to sync their games from Itchio to the Playdate de
 ## Screenshots and Descriptions
 
 <figure style="width: 25%;">
-    <img src="https://github.com/omniboyOK/playdate-itchio-sync-client/assets/16128709/2190fefa-1a21-46ae-a6bc-d44c9f1e5649"
+    <img src="https://github.com/omniboyOK/playdate-itchio-sync-client/assets/16128709/0bb5aa16-3a2a-4fb4-b649-ff59d477c64c"
          alt="Login Itchio" style="width: 100%;">
     <figcaption>Login Screen for Itchio Credentials</figcaption>
 </figure>
 <br>
 
 <figure style="width: 25%;">
-    <img src="https://github.com/omniboyOK/playdate-itchio-sync-client/assets/16128709/e8bcfad4-8418-4f39-b604-08755712efe9"
+    <img src="https://github.com/omniboyOK/playdate-itchio-sync-client/assets/16128709/b16626d0-cb57-4ca4-97b4-cee6d6d96d85"
          alt="Login Itchio – Awaiting Token" style="width: 100%;">
     <figcaption>Login Itchio – Awaiting Token Input</figcaption>
 </figure>

@@ -34,13 +34,16 @@ This application allows users to sync their games from Itchio to the Playdate de
 </figure>
 <br>
 
+<figure style="width: 25%;">
+    <img src="https://github.com/omniboyOK/playdate-itchio-sync-client/assets/16128709/d0b5e07a-6eb1-49d1-a13c-5e2236cdf68f"
+         alt="Home" style="width: 100%;">
+    <figcaption>Home Screen</figcaption>
+</figure>
+<br>
 
 <figure style="width: 25%;">
     <img src="https://github.com/omniboyOK/playdate-itchio-sync-client/assets/16128709/fcc95bae-2f8a-4d48-bdec-9122a417f0df"
          alt="My Games" style="width: 100%;">
     <figcaption>My Games Screen</figcaption>
 </figure>
-
-
-![Captura de pantalla 2024-02-14 172806]()
-![Captura de pantalla 2024-02-14 172811](https://github.com/omniboyOK/playdate-itchio-sync-client/assets/16128709/d0b5e07a-6eb1-49d1-a13c-5e2236cdf68f)
+<br>
